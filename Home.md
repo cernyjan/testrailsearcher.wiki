@@ -11,5 +11,5 @@ python3 testrailsearcher.py -s {server URL} -u {your-user-name-to-TestRail}<br /
 
 ## Using
 * Select project
-* Select Suites
+* Select suite
 * put keywords
